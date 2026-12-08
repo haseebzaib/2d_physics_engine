@@ -57,8 +57,14 @@ vector2D& vector2D::operator-=(const vector2D& other)
 
 double vector2D::magnitude() const
 {
-    //calculation from pythogrus theorem 
-    return sqrt(pow(vectorX,2) + pow(vectorY,2));
+    //calculation from Pythagorean theorem 
+    return sqrt((vectorX*vectorX) + (vectorY*vectorY));
+}
+
+double vector2D::magnitude_squared() const 
+{
+
+    return ((vectorX*vectorX) + (vectorY*vectorY));
 }
 
 

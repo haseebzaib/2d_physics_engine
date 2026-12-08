@@ -25,6 +25,7 @@ class vector2D {
 
     //mathmatical operations
     double magnitude() const;
+    double magnitude_squared() const;
 
 
     private:
