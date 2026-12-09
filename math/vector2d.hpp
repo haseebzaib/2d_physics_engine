@@ -24,8 +24,17 @@ class vector2D {
     vector2D& operator-=(const vector2D& other);
 
     //mathmatical operations
-    double magnitude() const;
-    double magnitude_squared() const;
+    double dot() const ;
+    double magnitude() const ;
+    double magnitude_squared() const ;
+    void normalize();
+    vector2D normalized() const;
+
+    double dot(const vector2D& other) const;
+    double cross(const vector2D& other) const;
+    double angle_between(const vector2D& other) const;
+    double distance_to(const vector2D& other) const;
+
 
 
     private:
